@@ -1,0 +1,6 @@
+{
+  "name": "Bithy Brains",
+  "description": "AI intelligence and memory engine powering Bithy with memory, RAG, tools, permissions and model routing.",
+  "capabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"],
+  "permissions": []
+}
